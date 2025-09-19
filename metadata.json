@@ -1,0 +1,5 @@
+{
+  "name": "Etalase AI",
+  "description": "An AI-powered application to generate professional and appealing product photos from an uploaded image, product description, and theme.",
+  "requestFramePermissions": []
+}
